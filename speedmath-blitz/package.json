@@ -1,0 +1,20 @@
+{
+  "name": "speedmath-blitz",
+  "version": "1.1.0",
+  "private": true,
+  "description": "SpeedMath Blitz by Digistudy Production — Client-side speed mathematics arcade game for Class 6–10",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "tsc --noEmit && vite build",
+    "build:singlefile": "tsc --noEmit && SINGLEFILE=true vite build --outDir dist-single",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vite": "^6.0.0",
+    "vite-plugin-singlefile": "^2.0.3",
+    "vitest": "^2.1.8"
+  }
+}
